@@ -1,0 +1,13 @@
+Step 1: Unzip folder
+Step 2: Open in Pycharm or VScode
+Step 3: cd backend
+Step 5: Activate the virtual environment
+  - On Windows: venv\Scripts\activate
+  - On macOS/Linux: pyenv activate myenv
+Step 7: python app.py
+
+For Frontend:
+Step 8: open the frontend folder in a new terminal
+Step 9: Install dependencies (npm install)
+Step 10: Start the frontend server (npm start)
+Step 11: Open your browser and go to http://localhost:3000 and test the application
